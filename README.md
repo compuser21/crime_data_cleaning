@@ -19,9 +19,6 @@ The dataset was intentionally designed with inconsistencies, missing values, dup
 
 The main goal was to transform raw, unstructured data into a **clean, analysis-ready dataset** suitable for exploratory data analysis (EDA) and machine learning tasks.
 
-Dataset source:  
-https://www.kaggle.com/datasets/sananshaikh/messy-crime-dataset-for-data-cleaning-practice
-
 ---
 
 ## 🎯 Objectives

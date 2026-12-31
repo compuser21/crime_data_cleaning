@@ -1,5 +1,7 @@
 # 🧹 Messy Crime Dataset Cleaning Project
 
+**English** | [简体中文](README.zh.md)
+
 ![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)
 ![Pandas](https://img.shields.io/badge/Pandas-Data%20Processing-150458.svg)
 ![NumPy](https://img.shields.io/badge/NumPy-Scientific%20Computing-013243.svg)
@@ -194,23 +196,16 @@ This step clearly shows that **data cleaning is not just preprocessing — it di
 
 ---
 
-## 🚀 Future Improvements
-
-- Add automated data validation checks
-- Perform exploratory data analysis (EDA)
-- Build a simple dashboard for crime trends
-- Extend pipeline into a reusable data cleaning module
-
----
-
-## 📌 Author
-
-Ali (compuser21) — Aspiring Data Analyst / ML Engineer  
-Focus: Data Analysis, Machine Learning, and Real-world Data Projects
-
----
-
 ## 📎 Dataset Source
 
 - Kaggle: Messy Crime Dataset for Data Cleaning Practice  
 https://www.kaggle.com/datasets/sananshaikh/messy-crime-dataset-for-data-cleaning-practice
+
+---
+
+## Author
+- Li Zhao (compuser21)
+- Aspiring Data Analyst / ML Engineer
+- Focus: Data Analysis, Machine Learning, and Real-world Data Projects
+- [GitHub: @compuser21](https://github.com/compuser21)
+
